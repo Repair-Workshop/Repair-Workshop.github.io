@@ -491,6 +491,7 @@ nav {
 .tag-keynote { background: var(--blue-light); color: var(--blue-mid); }
 .tag-invited { background: var(--teal-light); color: #047866; }
 .tag-panel   { background: #F3F0FF; color: #5B21B6; }
+.tag-advisory { background: var(--blue-light); color: var(--blue-mid); }
 
 /* ── Schedule ──────────────────────────────────────── */
 .schedule-table {
